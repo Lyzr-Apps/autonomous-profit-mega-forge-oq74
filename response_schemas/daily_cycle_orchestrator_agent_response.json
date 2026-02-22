@@ -1,0 +1,54 @@
+{
+  "agent_name": "Daily Cycle Orchestrator Agent",
+  "agent_id": "699aab9ae0f4d17f2c6aee8d",
+  "description": "Triggers the full analysis pipeline on schedule, logs cycle results, and handles execution orchestration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "cycle_id": "string",
+    "cycle_type": "string",
+    "timestamp": "string",
+    "status": "string",
+    "market_session": "string",
+    "signals_generated": "number",
+    "high_confidence_signals": "number",
+    "signals_summary": [
+      {
+        "asset": "string",
+        "direction": "string",
+        "confidence": "number",
+        "status": "string"
+      }
+    ],
+    "risk_alerts": [
+      "string"
+    ],
+    "cycle_duration_seconds": "number",
+    "next_cycle": "string",
+    "notes": "string"
+  },
+  "example_response": {
+    "cycle_id": "sample string",
+    "cycle_type": "sample string",
+    "timestamp": "sample string",
+    "status": "sample string",
+    "market_session": "sample string",
+    "signals_generated": 0,
+    "high_confidence_signals": 0,
+    "signals_summary": [
+      {
+        "asset": "sample string",
+        "direction": "sample string",
+        "confidence": 0,
+        "status": "sample string"
+      }
+    ],
+    "risk_alerts": [
+      "sample string"
+    ],
+    "cycle_duration_seconds": 0,
+    "next_cycle": "sample string",
+    "notes": "sample string"
+  }
+}

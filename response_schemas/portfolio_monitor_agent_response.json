@@ -1,0 +1,76 @@
+{
+  "agent_name": "Portfolio Monitor Agent",
+  "agent_id": "699aab9be0f4d17f2c6aee8f",
+  "description": "On-demand evaluation of current portfolio holdings, P&L tracking, and signal performance review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "portfolio_score": "number",
+    "portfolio_health": "string",
+    "total_value": "number",
+    "total_pnl": "number",
+    "total_pnl_pct": "number",
+    "unrealized_pnl": "number",
+    "realized_pnl": "number",
+    "positions": [
+      {
+        "asset": "string",
+        "direction": "string",
+        "entry_price": "number",
+        "current_price": "number",
+        "pnl": "number",
+        "pnl_pct": "number",
+        "size_pct": "number",
+        "duration_days": "number",
+        "risk_rating": "string"
+      }
+    ],
+    "signal_performance": {
+      "total_signals": "number",
+      "win_rate": "number",
+      "avg_return_pct": "number",
+      "best_signal": "string",
+      "worst_signal": "string"
+    },
+    "recommendations": [
+      "string"
+    ],
+    "risk_assessment": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "portfolio_score": 0,
+    "portfolio_health": "sample string",
+    "total_value": 0,
+    "total_pnl": 0,
+    "total_pnl_pct": 0,
+    "unrealized_pnl": 0,
+    "realized_pnl": 0,
+    "positions": [
+      {
+        "asset": "sample string",
+        "direction": "sample string",
+        "entry_price": 0,
+        "current_price": 0,
+        "pnl": 0,
+        "pnl_pct": 0,
+        "size_pct": 0,
+        "duration_days": 0,
+        "risk_rating": "sample string"
+      }
+    ],
+    "signal_performance": {
+      "total_signals": 0,
+      "win_rate": 0,
+      "avg_return_pct": 0,
+      "best_signal": "sample string",
+      "worst_signal": "sample string"
+    },
+    "recommendations": [
+      "sample string"
+    ],
+    "risk_assessment": "sample string",
+    "summary": "sample string"
+  }
+}

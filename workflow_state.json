@@ -1,0 +1,54 @@
+{
+  "agents": {
+    "market_research_agent": {
+      "agent_id": "699aab2f19186e87f841ff08",
+      "name": "Market Research Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "technical_analysis_agent": {
+      "agent_id": "699aab2fdbfbe2b909c9acda",
+      "name": "Technical Analysis Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "risk_management_agent": {
+      "agent_id": "699aab6207441b9b9ccdfd62",
+      "name": "Risk Management Agent",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-latest"
+    },
+    "trading_analysis_coordinator": {
+      "agent_id": "699aab7840a6251d913b4970",
+      "name": "Trading Analysis Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699aab2f19186e87f841ff08",
+        "699aab2fdbfbe2b909c9acda",
+        "699aab6207441b9b9ccdfd62"
+      ]
+    },
+    "daily_cycle_orchestrator": {
+      "agent_id": "699aab9ae0f4d17f2c6aee8d",
+      "name": "Daily Cycle Orchestrator Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "portfolio_monitor": {
+      "agent_id": "699aab9be0f4d17f2c6aee8f",
+      "name": "Portfolio Monitor Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  },
+  "schedules": {
+    "daily_cycle_orchestrator": {
+      "schedule_id": "699aaba1399dfadeac38250e",
+      "cron": "30 8 * * 1-5",
+      "timezone": "America/New_York",
+      "next_run": "2026-02-23T08:30:00-05:00",
+      "message": "Run pre-market analysis cycle. Analyze current market conditions, news, and generate trade signals for the trading day ahead."
+    }
+  }
+}

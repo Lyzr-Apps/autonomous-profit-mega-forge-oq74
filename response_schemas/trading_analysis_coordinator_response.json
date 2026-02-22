@@ -1,0 +1,62 @@
+{
+  "agent_name": "Trading Analysis Coordinator",
+  "agent_id": "699aab7840a6251d913b4970",
+  "description": "Coordinates market research, technical analysis, and risk assessment sub-agents; aggregates findings into unified trade signals with confidence scores and reasoning",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "cycle_id": "string",
+    "timestamp": "string",
+    "market_overview": "string",
+    "trade_signals": [
+      {
+        "asset": "string",
+        "direction": "string",
+        "entry_price": "number",
+        "stop_loss": "number",
+        "take_profit": "number",
+        "position_size_pct": "number",
+        "confidence_score": "number",
+        "risk_reward_ratio": "number",
+        "reasoning": "string",
+        "market_research_summary": "string",
+        "technical_summary": "string",
+        "risk_summary": "string"
+      }
+    ],
+    "portfolio_risk_summary": "string",
+    "agent_agreement_level": "string",
+    "next_actions": [
+      "string"
+    ],
+    "disclaimer": "string"
+  },
+  "example_response": {
+    "cycle_id": "sample string",
+    "timestamp": "sample string",
+    "market_overview": "sample string",
+    "trade_signals": [
+      {
+        "asset": "sample string",
+        "direction": "sample string",
+        "entry_price": 0,
+        "stop_loss": 0,
+        "take_profit": 0,
+        "position_size_pct": 0,
+        "confidence_score": 0,
+        "risk_reward_ratio": 0,
+        "reasoning": "sample string",
+        "market_research_summary": "sample string",
+        "technical_summary": "sample string",
+        "risk_summary": "sample string"
+      }
+    ],
+    "portfolio_risk_summary": "sample string",
+    "agent_agreement_level": "sample string",
+    "next_actions": [
+      "sample string"
+    ],
+    "disclaimer": "sample string"
+  }
+}
